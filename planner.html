@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academic Planner | Akinniyi Abiodun</title>
+  <link rel="icon" href="./img/done.png" type="image/x-icon">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a href="index.html" class="nav-brand">Akinniyi <span>Abiodun</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="planner.html" aria-current="page">Academic Planner</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <section>
+      <div class="container">
+        <p class="tag">Task Log</p>
+        <h1>Academic Planner</h1>
+        <p class="lede">A simple task manager for tracking coursework and project deadlines. Add a task, mark it done
+          when it's complete, or delete it. Tasks are saved in this browser so they're still here next time you visit.
+        </p>
+      </div>
+    </section>
+
+    <section class="reveal">
+      <div class="container">
+
+        <form id="task-form" class="planner-input-row" novalidate>
+          <label for="task-input" class="sr-only" style="position:absolute;left:-9999px;">New task</label>
+          <input type="text" id="task-input" name="task" placeholder="e.g. Verify Chapter 3 citations"
+            autocomplete="off">
+          <button type="submit" class="btn btn-primary">Add task</button>
+        </form>
+
+        <ul id="task-list"></ul>
+        <p id="task-empty" class="task-empty">No tasks yet, add your first one above.</p>
+
+        <div class="planner-stats">
+          <span>Total: <strong id="stat-total">0</strong></span>
+          <span>Completed: <strong id="stat-done">0</strong></span>
+          <span>Pending: <strong id="stat-pending">0</strong></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-alt reveal">
+      <div class="container">
+        <p class="tag">Sample entries</p>
+        <h2>This week's fixed deadlines</h2>
+        <p>Recurring items that don't go through the add/delete list above, just a quick reference table.</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Task</th>
+              <th>Course / Project</th>
+              <th>Due</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Finish design system components</td>
+              <td>SwiftPay Project</td>
+              <td>This week</td>
+            </tr>
+            <tr>
+              <td>Submit COS 102 lab assessment</td>
+              <td>COS 102</td>
+              <td>This week</td>
+            </tr>
+            <tr>
+              <td>Submit COS 106 term project</td>
+              <td>COS 106</td>
+              <td>End of term</td>
+            </tr>
+            <tr>
+              <td>Update exam PDF pipeline</td>
+              <td>MIVA Automation</td>
+              <td>Next week</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Akinniyi Abiodun. Built for COS 106 - Introduction to Web Technologies, MIVA Open University.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
